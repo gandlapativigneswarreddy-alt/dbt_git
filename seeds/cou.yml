@@ -1,0 +1,11 @@
+seeds:
+  - name: country
+    config: 
+      column_types:
+        id: varchar
+        country_code: varchar
+        country_name: varchar
+        city: varchar
+      
+
+
